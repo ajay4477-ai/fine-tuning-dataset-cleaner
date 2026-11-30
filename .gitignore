@@ -24,3 +24,6 @@ dist/
 
 # Generated reports
 reports/
+
+.pytest_cache/
+.coverage
