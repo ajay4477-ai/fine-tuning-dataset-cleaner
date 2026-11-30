@@ -130,11 +130,12 @@ def calculate_conflict_metrics(df):
         "conflict_groups": total_conflict_groups
     }
 
-def generate_quality_report(df):
+def generate_quality_report(df, validation_results=None):
 
     basic_statistics = calculate_basic_statistics(df)
 
-    validation_results = validate_dataset(df)
+    if validation_results is None:
+        validation_results = validate_dataset(df)
 
     validation_metrics = calculate_validation_metrics(
         validation_results
